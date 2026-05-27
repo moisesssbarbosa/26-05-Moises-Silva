@@ -5,5 +5,7 @@ public class Colheita {
     public Colheita(double quantidade, double peso) {
         this.quantidade = quantidade;
         this.peso = peso;
+        System.out.print("ola");
     }
+  
 }
